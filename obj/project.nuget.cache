@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "pdg6DAp50fM=",
+  "success": true,
+  "projectFilePath": "D:\\Users\\ssenejoa\\Desktop\\API_USUARIOS\\MiApiUsuarios\\MiApiUsuarios.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ssenejoa\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\ssenejoa\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
